@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ | サブスクどうする</title>
+<style>
+:root { --bg: #F4F5F8; --surface: #FFFFFF; --text: #1E2638; --muted: #5E6677; --accent: #2F6FED; --border: #E3E8F0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 500 16px/1.85 "Hiragino Maru Gothic ProN", "Zen Maru Gothic", "Yu Gothic UI", sans-serif; }
+.in { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.app { margin: 0; color: var(--muted); font-size: .9rem; }
+h1 { margin: 0 0 1.25rem; font-size: 1.75rem; line-height: 1.4; }
+h2 { margin: 0 0 .5rem; font-size: 1.05rem; line-height: 1.6; }
+p { margin: 0 0 .75rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+a { color: var(--accent); }
+nav a { padding: .5rem 1rem; border: 1.5px solid var(--border); border-radius: 999px; background: var(--surface); text-decoration: none; }
+nav a[aria-current] { background: var(--text); border-color: var(--text); color: #fff; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+section, .who { padding: 1.25rem; margin-bottom: .75rem; background: var(--surface); border: 1.5px solid var(--border); border-radius: 20px; }
+section p:last-child, .who p { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="in">
+<p class="app">サブスクどうする</p>
+<h1>お問い合わせ</h1>
+<nav aria-label="ページ"><a href="support.html" aria-current="page">お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
+<main>
+<section><h2>メールで問い合わせる</h2><p>kuro75268@gmail.com に送ってください。iPhone の機種と、困っていることを書いてもらえると、早くお返事できます。</p></section>
+<section><h2>お知らせが届きません</h2><p>iPhone の「設定」→「通知」→「サブスクどうする」で、通知が許可されているか確かめてください。許可されているときは、アプリの「設定」にある「ためしにお知らせを出す」を押すと、10秒後に届くか確かめられます。同じ画面で、お知らせする日が選ばれているかも見てください。停止中のサブスクのお知らせは出ません。</p><p>長いあいだアプリを開いていないと、お知らせが届かなくなることがあります。ときどき開いてください。</p></section>
+<section><h2>購入したのに、登録できる数が増えません</h2><p>購入したときと同じ Apple アカウントでサインインしているか確かめてから、アプリの「設定」にある「購入を復元」を押してください。「購入を復元」でお金がかかることはありません。保護者などの承認を待っているときは、承認されると自動で増えます。</p></section>
+<section><h2>返金してほしい</h2><p>返金は Apple が受け付けています。reportaproblem.apple.com から申し込んでください。返金されると、登録できる数はその購入をする前の数に戻ります。登録済みの記録は消えません。</p></section>
+<section><h2>機種を替えたら、登録した内容はどうなりますか</h2><p>登録した内容は iPhone の中に保存しています。このアプリを含む iPhone のバックアップから新しい iPhone を復元すると、登録した内容も移ります。アプリを入れ直して「購入を復元」を押すだけでは、登録した内容は移りません。</p></section>
+<section><h2>アプリで「解約した」を押すと、サブスクも解約されますか</h2><p>いいえ。アプリの中の記録が停止中に変わるだけです。解約は、そのサブスクを申し込んだ所（各サービスや App Store など）で行ってください。</p></section>
+<section><h2>候補の料金が今の料金と違います</h2><p>候補の料金は、調べた時点の目安です。実際に払っている金額に直して登録してください。登録したあとでも、ホームの一覧でそのサブスクを押すと直せます。</p></section>
+</main>
+<footer class="who"><p>運営者：クロ</p><p>連絡先：kuro75268@gmail.com</p></footer>
+</div>
+</body>
+</html>
